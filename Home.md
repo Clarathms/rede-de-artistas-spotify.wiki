@@ -19,11 +19,11 @@
 ### Linguagens do Projeto: 
 > Python e JavaScript
 
-### Público-alvo: 
+#### Público-alvo: 
 > Adultos que gostam de ouvir música e querem recomendações de cantores novos com base nos de sua preferência
 
-### Quem irá validar o projeto? Como medir o sucesso?
+#### Quem irá validar o projeto? Como medir o sucesso?
 > Através de uma pesquisa com o público-alvo do qual o projeto será destinado. A partir dessa pesquisa, uniremos as notas e feedbacks de todos para saber se a aplicação cumpriu seu objetivo.
 
-### Escopo (Como será feito):
+#### Escopo (Como será feito):
 > Será utilizado um programa em Python que se conecta à API do Spotify e seu banco através da importação das bibliotecas. Além disso, no front-end terá uma interface em ReactJS, com o qual o usuário irá interagir para fazer suas pesquisas. 
