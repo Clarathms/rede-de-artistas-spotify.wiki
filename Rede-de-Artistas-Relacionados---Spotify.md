@@ -1,4 +1,5 @@
 [Estrutura de Dados II - 2022.2 - BSI - UNIRIO](https://github.com/priscillasz/rede-de-artistas-spotify)
+
 _Grupo 4:_ _[Clara Maciel](https://github.com/DanielPFM01), [Daniel Pareschi](https://github.com/DanielPFM01), [Eduardo Santos](https://github.com/edusantosgoncalves), [Luca Darly](https://github.com/lucadarly) e [Priscilla Souza](https://github.com/priscillasz)_
 
 #### O que é?
