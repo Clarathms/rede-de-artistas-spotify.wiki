@@ -20,3 +20,23 @@ Pós-Condições | O Sistema envia o input do usuário para a API (CDU 2 - Envia
 Regras de Negócio | N/A
 
 </div></b>
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-ac733de3-7fff-6882-582b-18761ae5a6c5"><h2 dir="ltr" style="line-height:1.38;margin-top:18pt;margin-bottom:6pt;"><span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">CDU 2 - Criar grafo</span></h2><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Nome | Criar grafo
+-- | --
+Objetivo | O Sistema envia o nome escolhido pelo usuário para a API.
+Atores | Sistema; API.
+Pré-condições | Usuário no sistema; Usuário escreve o nome do artista.
+Trigger | O usuário seleciona a opção "Confirmar Nome".
+Fluxo Principal | O sistema recebe o nome enviado e  envia para o código.O código envia a informação para a API.A  API retorna os nomes de artistas que se conectam ao artista enviado ao código.O sistema organiza os artistas conectados em forma de grafo;O sistema envia o resultado para a tela principal da aplicação, exibindo em forma de lista os 10 nomes de artistas similares ao requisitado e o grafo com todos os nomes.
+Fluxo Alternativo | N/A
+Extensões | N/A
+Pós-Condições | Busca realizada: O resultado da busca é exibido ao usuário.
+Regras de Negócio | N/A
+
+</div></b><!--EndFragment-->
+</body>
+</html>
