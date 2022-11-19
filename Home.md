@@ -17,7 +17,7 @@
 > Para ter acesso a essa API, importamos a biblioteca spotipy (do Python), e em seguida informamos o Client_Id e Client_Secret que foram gerados a partir de um cadastro no site do Spotify, assim, a biblioteca consegue se conectar com a API do Spotify e liberar o acesso aos dados que serão utilizados ao longo do projeto.
 
 #### Linguagens do Projeto: 
-> Python e JavaScript
+> Python e JavaScript (ReactJS)
 
 #### Público-alvo: 
 > Adultos que gostam de ouvir música e querem recomendações de cantores novos com base nos de sua preferência
