@@ -1,7 +1,7 @@
 O banco de dados que utilizaremos será oriundo da API do Spotify.
 Esses dados serão dinâmicos, já que esses dados vão variar conforme a entrada do usuário.
 
-Exemplo:
+#### Exemplo:
 O usuário deseja buscar a rede de artistas relacionados ao artista "Charlie Puth", e a API responde em formato JSON a rede de artistas relacionados a ele:
 ```json
 {
