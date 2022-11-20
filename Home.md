@@ -13,8 +13,7 @@ _**Grupo 4:**_ _[Clara Maciel](https://github.com/Clarathms), [Daniel Pareschi](
 > Uma recomendação desse porte, apoiada em uma rede de grafos, se mostra necessária para demonstrar que o estudo de grafos está intrinsecamente ligado a sistemas e aplicações cotidianas. Além disso, com essa aplicação, o usuário poderá renovar seu repertório musical com cantores de estilos similares ao de sua preferência pessoal e ainda permitir que o trabalho de outros cantores, não tão famosos, seja reconhecido.
 
 #### Banco de Dados
-
-> Os dados utilizados neste projeto serão coletados a partir de uma API do próprio Spotify. 
+> Os dados utilizados neste projeto serão coletados a partir da API do próprio Spotify. 
 > Para ter acesso a essa API, importamos a biblioteca spotipy (do Python), e em seguida informamos o Client_Id e Client_Secret que foram gerados a partir de um cadastro no site do Spotify, assim, a biblioteca consegue se conectar com a API do Spotify e liberar o acesso aos dados que serão utilizados ao longo do projeto.
 
 #### Linguagens do Projeto
@@ -26,6 +25,6 @@ _**Grupo 4:**_ _[Clara Maciel](https://github.com/Clarathms), [Daniel Pareschi](
 #### Quem irá validar o projeto? Como medir o sucesso?
 > Através de uma pesquisa com o público-alvo do qual o projeto será destinado. A partir dessa pesquisa, uniremos as notas e feedbacks de todos para saber se a aplicação cumpriu seu objetivo.
 
-#### Escopo (Como será feito?)
+#### Escopo 
 > Será utilizado um programa em Python que se conecta à API do Spotify e seu banco através da importação das bibliotecas. Além disso, no front-end terá uma interface em ReactJS, com o qual o usuário irá interagir para fazer suas pesquisas. 
 * **Sobre o algoritmo:** O grafo se origina a partir de um artista que é escolhido pelo usuário. Dele, consegue-se recuperar 20 artistas relacionados através de um método específico da biblioteca _spotipy_. O grafo, então, vai crescendo, já que para cada artista relacionado são adicionados os seus respectivos artistas relacionados até que o grafo tenha 1000 nós. O fator decisivo para um artista relacionado ser inserido no grafo é a sua popularidade. Ou seja, podemos filtrar para que apenas artistas relacionados com popularidade acima de um determinado valor possam ser adicionados à rede. Vale ressaltar que esse filtro poderia ser feito por outros atributos, como o _'artist_first_genre'_, mas para o escopo desse projeto optamos pelo atributo _'artist_popularity'_ como decisor.
