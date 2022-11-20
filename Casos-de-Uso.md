@@ -10,7 +10,7 @@
 Nome | Buscar artista
 -- | --
 Objetivo | O ator escolhe o nome do artista que vai buscar no sistema.
-Atores | Usuário
+Atores | Usuário, API
 Pré-condições | N/A
 Trigger | Ator entra no Sistema.
 Fluxo Principal | 1. O Sistema exibe a página principal e solicita que o ator insira o artista que deseja buscar. <br/> 2. O ator insere o nome do artista escolhido e seleciona "Buscar". <br/> 3. A API realiza a busca do artista de acordo com o nome inserido. 4. O sistema exibe opções de nomes de artistas iguais ou similares a que o ator enviou de acordo com a busca da API e solicita que o usuário escolha uma. [A1]<br/> 5. O ator seleciona a opção de nome que deseja e seleciona a opção "Confirmar Nome".
