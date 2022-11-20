@@ -1,7 +1,7 @@
 # Rede de Artistas Relacionados - Spotify
 [Estrutura de Dados II - 2022.2 - BSI - UNIRIO](https://github.com/priscillasz/rede-de-artistas-spotify)
 
-_Grupo 4:_ _[Clara Maciel](https://github.com/Clarathms), [Daniel Pareschi](https://github.com/DanielPFM01), [Eduardo Santos](https://github.com/edusantosgoncalves), [Luca Darly](https://github.com/lucadarly) e [Priscilla Souza](https://github.com/priscillasz)_
+_**Grupo 4:**_ _[Clara Maciel](https://github.com/Clarathms), [Daniel Pareschi](https://github.com/DanielPFM01), [Eduardo Santos](https://github.com/edusantosgoncalves), [Luca Darly](https://github.com/lucadarly) e [Priscilla Souza](https://github.com/priscillasz)_
 
 #### O que é?
 > Rede que mostra artistas similares a um artista específico, famosos ou não. O grafo se origina a partir de um artista que é escolhido pelo usuário. Dele, consegue-se recuperar 20 artistas relacionados através de um método específico da biblioteca _spotipy_. O grafo, então, vai crescendo, já que para cada artista relacionado, são adicionados os seus respectivos artistas relacionados até que o grafo tenha 1000 nós. O fator decisivo para um artista relacionado ser inserido no grafo é a sua popularidade. Ou seja, podemos filtrar para que apenas artistas com popularidade acima de um determinado valor possam ser adicionados a rede. Vale ressaltar que esse filtro poderia ser feito para outros atributos, como o _'artist_first_genre'_, mas para o escopo desse projeto, optamos pelo atributo _'artist_popularity'_ como decisor.
