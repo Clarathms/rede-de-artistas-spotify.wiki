@@ -1,5 +1,5 @@
-## Diagrama de CDU
-![Diagrama de CDU](https://github.com/priscillasz/rede-de-artistas-spotify/blob/master/cdus/ED2-CDUs.png "Diagrama de CDU")
+## Diagrama de CDUs
+![Diagrama de CDUs](https://github.com/priscillasz/rede-de-artistas-spotify/blob/master/cdus/ED2-CDUs.png "Diagrama de CDUs")
 
 ## Descrição dos CDU
 
@@ -21,9 +21,11 @@ Regras de Negócio | N/A
 
 </div></b>
 
+
+### CDU 2 - Criar grafo
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-ac733de3-7fff-6882-582b-18761ae5a6c5"><h2 dir="ltr" style="line-height:1.38;margin-top:18pt;margin-bottom:6pt;"><span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">CDU 2 - Criar grafo</span></h2><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<b id="docs-internal-guid-1973a75b-7fff-bb04-f965-b265946a8340" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
 
 Nome | Criar grafo
 -- | --
