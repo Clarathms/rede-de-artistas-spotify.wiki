@@ -29,7 +29,7 @@ Regras de Negócio | N/A
 
 Nome | Criar grafo
 -- | --
-Objetivo | O Sistema envia o nome escolhido pelo usuário para a API e retorna um grafo.
+Objetivo | O retorna um grafo.
 Atores | Sistema; API.
 Pré-condições | Usuário no sistema; Usuário escreve o nome do artista.
 Trigger | O usuário seleciona a opção "Criar grafo".
