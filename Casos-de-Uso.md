@@ -33,7 +33,7 @@ Objetivo | O Sistema envia o nome escolhido pelo usuário para a API e retorna u
 Atores | Sistema; API.
 Pré-condições | Usuário no sistema; Usuário escreve o nome do artista.
 Trigger | O usuário seleciona a opção "Criar grafo".
-Fluxo Principal | 1. O sistema exibe uma tela de espera e envia o nome selecionado para a API. <br/> 2. A API retorna os nomes de artistas que se conectam ao artista enviado ao código. <br/> 3. O sistema organiza os artistas conectados em forma de grafo e exibe uma listagem com os nomes de artistas similares ao requisitado e o grafo com todos os nomes. 
+Fluxo Principal | 1. O sistema exibe uma tela de espera e envia o nome selecionado para a API. <br/> 2. A API retorna os nomes de artistas que se conectam ao artista enviado ao código. <br/> 3. O sistema organiza os artistas conectados em forma de grafo, e retorna o resultado ao usuário. 
 Fluxo Alternativo | N/A
 Extensões | N/A
 Pós-Condições | Busca realizada: O resultado da busca é exibido ao usuário.
