@@ -13,7 +13,7 @@ Objetivo | O ator escolhe o nome do artista que vai buscar no sistema.
 Atores | Usuário, API
 Pré-condições | N/A
 Trigger | Ator entra no Sistema.
-Fluxo Principal | 1. O Sistema exibe a página principal e solicita que o ator insira o nome do artista que deseja buscar. <br/> 2. O ator insere o nome do artista escolhido. <br/> 3. A API realiza a busca do artista de acordo com o nome inserido. <br/> 4. O sistema exibe opções de nomes de artistas iguais ou similares a que o ator enviou de acordo com a busca da API e solicita que o usuário selecione uma. [A1]<br/> 5. O ator seleciona a opção de nome que deseja e em seguida pressiona o botão "Criar grafo".
+Fluxo Principal | 1. O Sistema exibe a página principal e solicita que o ator insira o nome do artista que deseja buscar. <br/> 2. O ator insere o nome do artista escolhido. <br/> 3. A API realiza a busca do artista de acordo com o nome inserido. <br/> 4. O sistema exibe opções de nomes de artistas iguais ou similares a que o ator enviou de acordo com a busca da API e solicita que o usuário selecione uma. [A1]<br/> 5. O usuário seleciona a opção de nome que deseja e em seguida pressiona o botão "Criar grafo".
 Fluxo Alternativo | [A1] - A API não encontra opções para o nome inserido <br/> 1. O Sistema exibe uma mensagem de erro e solicita que o usuário digite o nome novamente. <br/> 1. Retorna ao passo 2 do Fluxo Principal.
 Extensões | N/A
 Pós-Condições | O Sistema envia o input do usuário para a API (CDU 2 - Enviar artista).
